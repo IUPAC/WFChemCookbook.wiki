@@ -2,7 +2,7 @@
 
 * [What is the IFCC?](What-is-the-IFCC%3F)
 * [How was the IFCC developed?](How-was-the-IFCC-developed%3F)
-* [How to create content for the IFCC](How to create content for the IFCC)
+* [How to create content for the IFCC](How-to-create-content-for-the-IFCC)
 * How to submit content to the IFCC
 * Benefits of contributing to the IFCC?
 
