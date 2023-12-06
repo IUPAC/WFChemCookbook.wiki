@@ -1,4 +1,4 @@
-## Welcome to the CookBook wiki!
+# Welcome to the CookBook wiki!
 
 This wiki is a resource about the IUPAC FAIR Chemistry CookBook (IFCC) to help the community to contribute to the content of the CookBook.
 It is described in the following sections:
