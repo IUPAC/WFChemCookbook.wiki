@@ -15,6 +15,9 @@ So you use the Cookbook all the time but have found an important topic missing a
 * Available with an open license (preferably CC BY-SA), so be aware of the license of any resource(s) you might redevelop for a contribution as those licenses must also be open.
 
 ## Format of a Contribution
+The IFCC has been developed using the [Jupyter Book](https://jupyterbook.org/) (JB) Python package and administered [on GitHub as an open repository](https://github.com/IUPAC/WFChemCookbook).  More details on the development of the Cookbook website can be found here, but the consequence of using JB is that the content needs to be submitted as either [Markdown](https://jupyterbook.org/en/stable/content/myst.html) (.md) files or [Jupyter Notebook](https://jupyterbook.org/en/stable/file-types/notebooks.html) (.ipynb) (not to be confused with Jupyter Book).  The difference between the two is as follows:
+* **Markdown files (MD)** are text files that can be written in any text editor using a [syntax](https://commonmark.org/help/tutorial/) that allows the content to be easily converted in HTML (web page format).
+* **Jupyter Notebook (JN)** files are [Python files](https://jupyter.org/) allowing for both text and executable Python code that can be run in the browser via the [Binder](https://mybinder.org/) or [Google Colab](https://colab.research.google.com/) websites. JN files allow for a more interactive user experience but require a knowledge of Python to develop.
 
 ## Creating your Contribution
 
