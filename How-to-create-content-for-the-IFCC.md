@@ -20,7 +20,7 @@ The IFCC has been developed using the [Jupyter Book](https://jupyterbook.org/) (
 * **Jupyter Notebook (JN)** files are [Python files](https://jupyter.org/) allowing for both text and executable Python code that can be run in the browser via the [Binder](https://mybinder.org/) or [Google Colab](https://colab.research.google.com/) websites. JN files allow for a more interactive user experience but require a knowledge of Python to develop.
 
 ## Creating your Contribution
-Contributions to the Cookbook must contain at least one MD file or JN file and can include content such as files (text, Word, Excel, etc.), images (.png only), and/or videos (links to YouTube).  All content should be saved into one folder using the [structure outlined here]().  This is important as it will make it easy to merge your contribution into the main structure of the project.
+Contributions to the Cookbook must contain at least one MD file or JN file and can include content such as files (text, Word, Excel, etc.), images (.png only), and/or videos (links to YouTube).  All content should be saved into one folder using the [structure outlined here](Structure-and-Naming-of-IFCC-Contribution-Folders).  This is important as it will simplify the addition of your contribution into the main structure of the project.
 
 ### Organizing your Contribution files
 
