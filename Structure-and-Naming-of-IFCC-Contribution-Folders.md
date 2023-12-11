@@ -1,0 +1,1 @@
+All files needed for a Cookbook contribution are organized in a contribution folder. This document describes the structure of the contribution folder and guidelines for file naming (naming conventions).  An example contribution folder is shown below:
