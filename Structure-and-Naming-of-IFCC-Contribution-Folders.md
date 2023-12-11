@@ -2,7 +2,7 @@ All files needed for a Cookbook contribution are organized in a contribution fol
 
 ![contrib_folder](https://github.com/IUPAC/WFChemCookbook/assets/540150/69c8a527-51d3-4636-83a0-2db9ed724628)
 
-Contributors should create a short name of their contribution with a suggested max length of 18 characters, using '_' for spaces.  This is then appended to the three character code for the content type being submitted and separated by a '_'.
+Contributors should create a short name of their contribution with a suggested max length of 18 characters, using `_` for spaces.  This is then appended to the three character code for the content type being submitted and separated by a `_`.
 
 The list of category names and codes are:
 * ingredients: `ing`
