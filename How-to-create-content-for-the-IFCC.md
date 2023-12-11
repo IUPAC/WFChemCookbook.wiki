@@ -22,7 +22,7 @@ The IFCC has been developed using the [Jupyter Book](https://jupyterbook.org/) (
 ## Creating your Contribution
 Contributions to the Cookbook must contain at least one MD file or JN file and can include content such as files (text, Word, Excel, etc.), images (.png only), and/or videos (links to YouTube).  All content should be saved into one folder using the [structure outlined here](Structure-and-Naming-of-IFCC-Contribution-Folders).  This is important as it will simplify the addition of your contribution into the main structure of the project.
 
-### Organizing your Contribution files
+You contribution folder is just a folder on your computer, however its exact location is important on how you intend to submit your contribution. If you intend to submit your contribution via a GitHub PR (see ) then the folder must be part of the local clone of the Cookbook repository.  However, for those that submit via a GitHub Contribution Issue the folder can be anywhere on your hard drive.  For options on working with the contribution folder in different pieces of software please see this [document](https://docs.google.com/document/d/1DAetr5V43S7aTf_bueuJ5fVZ3kmyiyIiwC2GXWo7RxE).
 
 ## How to Submit a Contribution
 
