@@ -11,10 +11,11 @@ Google Colaboratory ([Colab](https://colab.research.google.com/)) is a free Goog
 Integrated Development Environment (IDE) software are the mainstay of professional coders across many different coding languages.  The reason is they have features that help developers write code (i.e. auto-completion), detect language errors, conform to standards, and run code live to detect execution errors.  In addition, they typically integrate with other tools/services (e.g. GitHub, git) and technologies (e.g. FTP, SSH) and manage installation of software packages.  This makes writing code much more efficient, agile, and high quality. The following IDE's are the commonly used for coding Python.
 
 ### PyCharm (JetBrains)
-PyCharm is JetBrains IDE for coding in Python, however because it was developed alongside a number of other IDEs for other languages, it is rich in features, very stable, and actively supported and really good.  The only downside is that it is a commercial product and therefore only free for those in education (both teachers and students).
-
-PyCharm can be found at [https://www.jetbrains.com/pycharm/](https://www.jetbrains.com/pycharm/) and extensive documentation can be found [here](https://www.jetbrains.com/help/pycharm/getting-started.html).
+PyCharm is JetBrains IDE for coding in Python, however because it was developed alongside a number of other IDEs for other languages, it is rich in features, very stable, and actively supported and really good.  The only downside is that it is a commercial product and therefore only free for those in education (both teachers and students). PyCharm can be found at [https://www.jetbrains.com/pycharm/](https://www.jetbrains.com/pycharm/) and extensive documentation can be found [here](https://www.jetbrains.com/help/pycharm/getting-started.html).
 
 ![pycharm_jnb](https://github.com/IUPAC/WFChemCookbook/assets/540150/442ace83-e70a-4543-9658-bd89219aadea)
 
 ### VS Code (Microsoft)
+Visual Studio Code (VS Code) (not to be confused with Visual Studio) is a free coding IDE from Microsoft that runs on any platform ([https://code.visualstudio.com/](https://code.visualstudio.com/)) and supports multiple programming languages including Python through added extensions.  Documentation can be found at [https://code.visualstudio.com/docs](https://code.visualstudio.com/docs), and there is a good introduction to using Python in VS Code at [https://www.youtube.com/watch?v=E9U-EBG8jVk](https://www.youtube.com/watch?v=E9U-EBG8jVk).
+
+![vscode_jnb](https://github.com/IUPAC/WFChemCookbook/assets/540150/c685f200-245c-4828-80b0-db586e1199cc)
