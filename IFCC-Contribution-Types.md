@@ -1,6 +1,6 @@
 The IFCC is intended to be a resource for the chemistry community where different types of users, working at the interface of chemistry and chemical data, can find resources to help them make their data more FAIR.  This can be achieved in many ways and users can come from many perspectives.
 
-Therefore, the scope of the Cookbook is quite broad and needs to serve diverse communities of users.  This document delineates the different types of content that are a part of the site and use cooking metaphors throughout to help ground users (and contributors) in the intent behind the content available.
+Therefore, the scope of the Cookbook is quite broad and needs to serve diverse communities of users.  This document delineates the different types of content that are a part of the site and uses cooking metaphors throughout to help ground users (and contributors) in the intent behind the content available.
 
 ## Ingredients (Where to find FAIR chemical data)
 Users of the Cookbook may not be aware where to find reliable chemical data and what type(s) of data are available at specific sites.  Content in this section should focus on a specific resource, discuss the types of data that can be found, describe the mechanisms by which the data can be retrieved, and indicate the reuse license of the data. In addition, the topics of FAIRness, fitness for purpose, and general data interoperability should be highlighted, re-enforcing these topics as important to the decisions of reusers.
@@ -11,7 +11,7 @@ This section should describe more complicated application of multiple workflow s
 ## Recipes (Workflows to access/publish FAIR data)
 Entries in this section will likely take more time to develop as they involve describing and in demonstrating the application of a tool on a specific data resource.  This content does not have to be interactive, however the use of an interactive component will likely improve users understanding and recall of the workflow.  Step-by-step instructions, video demonstrations, and Jupyter notebooks are different ways in which users will be engaged, and the inclusion of an example that the user can work on is encouraged.
 
-## (Culinary) School (Background material on chemistry/computer science)
+## (Culinary) School (Background material on chemistry/data science)
 Given that most users of the cookbook will not be cheminformatics/data science experts, there needs to be some content that provides background material to users. Generally this would mean content about chemistry information and data needed by a computer science/data science background AND computer science information needed by a chemistry professional or student.  Some of this material will be available externally and linked in pages, but other content might be best discussed in the context of computer science or chemistry to communicate how they relate.
 
 ## Plating (Standards for data organization)
