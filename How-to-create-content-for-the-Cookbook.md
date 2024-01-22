@@ -9,6 +9,7 @@ So you use the Cookbook all the time but have identified an important topic miss
   * _Tools & Web Services_: Tools you can use to help you be more FAIR.  These can be programs/packages installed on your computer or web-based services.
   * _Data Manipulations_: Atomized workflows for specific tasks related to managing machine-readable chemical data.
   * _Use cases and workflows_: Multiple stage (tasks) workflows to address specific use cases for preparing or reusing FAIR data.
+* Contribution page must include a metadata dropdown at the top of the file (right after the title) with metadata described here. 
 * Available with an open license (preferably CC BY-SA). Check the license of any resource(s) you might redevelop for a contribution as those licenses must also be open.
 
 ## Format of a Contribution
