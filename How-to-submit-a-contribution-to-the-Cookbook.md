@@ -5,17 +5,17 @@ Contributions to the Cookbook are administered through the projects’ [GitHub r
 
 Contributions can be made via the following mechanisms.
 
-## Submit a PR to the IFCC GitHub Repository
+## Submit a PR to the Cookbook GitHub Repository
 - Clone the repository to your local computer, either using the GitHub link (https://github.com/IUPAC/WFChemCookbook.git) OR using the built in mechanism in your chosen IDE/software.
 - Create a local branch named as `<initials>_contribution_<sub#>` (i.e. `sjc_contribution_1`) (using this format will allow us to keep track of contributions).
 - Create a folder in the contributions folder named in accordance with these [guidelines](Structure-and-Naming-of-IFCC-Contribution-Folders).
-- Add your contribution files to the folder in the previous step again using the [guidelines](Structure-and-Naming-of-IFCC-Contribution-Folders)).
+- Add your contribution files to the folder in the previous step again using the [guidelines](Structure-and-Naming-of-IFCC-Contribution-Folders).
 - Once your files are complete submit a PR to the `contributions` branch of the IFCC project.
 
 ## Submit a Contribution Issue to the GitHub Repository
 - Create your contribution in a folder as described by the following [guidelines](Structure-and-Naming-of-IFCC-Contribution-Folders).
 - Create a zip file of your contribution folder.
-- Using the [GitHub issue template](https://github.com/IUPAC/WFChemCookbook/issues/new?template=contribution.md), fill out the information about your contribution, and attach your zip file.
+- Using the [GitHub issue template for contributions](https://github.com/IUPAC/WFChemCookbook/issues/new?template=contribution.md), fill out the information about your contribution, and attach your zip file.
 - Submit your contribution issue.  Once verified, your zip file will be used by one of the administrators to create and submit a PR on your behalf.
 
 
