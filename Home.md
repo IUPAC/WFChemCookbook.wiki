@@ -3,7 +3,7 @@
 * [What is the IUPAC FAIR Chemistry Cookbook?](What-is-the-IFCC%3F)
 * [How was the  Cookbook developed?](How-was-the-Cookbook-developed%3F)
 * [How to create content for the Cookbook](How-to-create-content-for-the-Cookbook)
-* [How to submit a contribution to the Cookbook](How-to-submit-a-contribution-to-the-IFCC)
-* [Benefits of contributing to the Cookbook](Benefits-of-contributing-to-the-IFCC)
+* [How to submit a contribution to the Cookbook](How-to-submit-a-contribution-to-the-Cookbook)
+* [Benefits of contributing to the Cookbook](Benefits-of-contributing-to-the-Cookbook)
 
 If you have suggestions for other content in wiki, please contact [Stuart Chalk](mailto:schalk@unf.edu?subject=Cookbook).
