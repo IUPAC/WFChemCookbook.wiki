@@ -8,7 +8,7 @@ Contributions can be made via the following mechanisms.
 This requires the contributor has installed software to manage a local copy of a forked copy of the repository plus has the [Git version control system](https://git-scm.com/) (VCS) installed. (PyCharm and VS Code mentioned [here](Creating-Jupyter-Notebooks) have this capability included, as does the free software [GitHub Desktop](https://desktop.github.com/)).  The process is as followed:
 - Login to GitHub, go to the [main page of this repo](https://github.com/IUPAC/WFChemCookbook) and click the Fork button (top right).
 - Fill out the 'Create new fork' page and submit.  This will create the Fork (complete copy) of the Cookbook repo on the contributors GitHub account.  The directions below are done using the 'forked' copy a contributor has in their GitHub account.
-- Clone the repository to your local computer, either using the GitHub link (https://github.com/<yourusername>/WFChemCookbook.git) OR using the built in mechanism in your chosen IDE/software.
+- Clone the repository to your local computer, either using the GitHub link (<span>https://</span>github.com/GitHubUserName/WFChemCookbook.git) OR using the built in mechanism in your chosen IDE/software.
 - Create a local branch named as `<initials>_contribution_<sub#>` (i.e. `sjc_contribution_1`) (using this format will allow us to keep track of contributions).
 - Create a folder in the local contributions folder named in accordance with these [guidelines](Structure-and-Naming-of-Cookbook-Contribution-Folders).
 - Add your contribution files to the folder in the previous step again using the [guidelines](Structure-and-Naming-of-Cookbook-Contribution-Folders).
